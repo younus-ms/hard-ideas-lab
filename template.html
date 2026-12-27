@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- القالب: صفحة HTML واحدة. العناصر النائبة الثلاثة (الأنماط، المحرّك، المحطات) تُستبدل وقت البناء (build.mjs) بمحتوى الملفات الفعلية. لا يوجد أي رابط خارجي: لا خطوط من الإنترنت ولا مكتبات — التطبيق يعمل offline. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مختبر الأفكار الصعبة — Hard Ideas Lab</title>
+<meta name="description" content="عشر محطات محاكاة تفاعلية لعشر أفكار علمية صعبة الشرح. Ten interactive stations that let a learner grasp ten ideas that resist plain explanation. Offline, single file, Arabic + English.">
+<!-- كل التنسيقات تُدمج هنا داخل وسم style واحد. -->
+<style>/*{{STYLES}}*/</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><div style="padding:40px;font-family:sans-serif">This lab needs JavaScript. · هذا المختبر يحتاج تشغيل JavaScript.</div></noscript>
+<!-- المحرّك ثم المحطات: المحرّك أولًا لأنه يعرّف LAB وLAB.define، والمحطات بعده تسجّل نفسها في المصفوفة عند التحميل. -->
+<script>/*{{CORE}}*/</script>
+<script>/*{{STATIONS}}*/</script>
+</body>
+</html>
